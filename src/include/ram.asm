@@ -1,0 +1,3 @@
+.RAMSECTION "RAM"
+test: db
+.ENDS
